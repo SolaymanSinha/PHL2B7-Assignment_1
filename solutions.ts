@@ -15,9 +15,9 @@ function reverseString(value: string) {
 
 // Problem 03
 type StringOrNumber = string | number;
-function checkType(value: StringOrNumber) {
+function checkType(value: StringOrNumber): string {
   if (typeof value === "string") return "String";
-  else if (typeof value === "number") return "Number";
+  return "Number";
 }
 
 // Problem 04
