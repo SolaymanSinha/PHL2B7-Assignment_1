@@ -5,7 +5,7 @@ function filterEvenNumbers(numbers: number[]) {
 
 // Problem 02
 function reverseString(value: string) {
-  let reversedArray = [];
+  let reversedArray: string[] = [];
   for (let i = value.length - 1; i >= 0; i--) {
     reversedArray.push(value[i]);
   }
