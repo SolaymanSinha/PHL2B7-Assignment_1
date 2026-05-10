@@ -20,4 +20,11 @@ function checkType(value: StringOrNumber) {
   else if (typeof value === "number") return "Number";
 }
 
-console.log(checkType(20));
+// Problem 04
+function getProperty<T extends object, K extends keyof T>(obj: T, key: K) {
+  if (key in obj) {
+    return obj[key];
+  }
+}
+const user = { id: 1, name: "John Doe", age: 21 };
+console.log(getProperty(user, "name"));
