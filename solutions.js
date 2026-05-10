@@ -55,5 +55,14 @@ class Student extends Person {
         return `Name: ${this.name}, Age: ${this.age}, Grade: ${this.grade}`;
     }
 }
-const student = new Student("Alice", 20, "A");
-console.log(student.getDetails());
+// Problem 07
+function getIntersection(array1, array2) {
+    return array1.filter((value) => {
+        for (let i = 0; i < array2.length; i++) {
+            if (array2[i] === value) {
+                return true;
+            }
+        }
+    });
+}
+console.log(getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7]));
