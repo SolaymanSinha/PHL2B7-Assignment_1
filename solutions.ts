@@ -13,4 +13,11 @@ function reverseString(value: string) {
   return reversedArray.join("");
 }
 
-console.log(reverseString("Hello"));
+// Problem 03
+type StringOrNumber = string | number;
+function checkType(value: StringOrNumber) {
+  if (typeof value === "string") return "String";
+  else if (typeof value === "number") return "Number";
+}
+
+console.log(checkType(20));
