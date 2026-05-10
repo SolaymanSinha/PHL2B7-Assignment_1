@@ -76,5 +76,3 @@ class Student extends Person {
 function getIntersection(array1: number[], array2: number[]): number[] {
   return array1.filter((value) => array2.includes(value));
 }
-
-console.log(getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7]));
